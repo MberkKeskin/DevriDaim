@@ -1,0 +1,16 @@
+# Training data, binary weights and local evaluation images
+raw-data/
+prepared-data/
+models/*.onnx
+models/*.pth
+models/*.pt
+models/*.engine
+models/*.xml
+models/*.bin
+artifacts/*
+!artifacts/metrics.json
+!artifacts/MODEL_CARD.md
+!artifacts/data_card.json
+!artifacts/class_map.json
+!artifacts/production_config.json
+!artifacts/training_config_v21.py

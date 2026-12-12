@@ -1,0 +1,107 @@
+{
+  "class_order": [
+    "plastic_bottle",
+    "aluminum_can",
+    "glass",
+    "paper",
+    "organic",
+    "battery"
+  ],
+  "sources": {
+    "drinking": {
+      "title": "Drinking Waste Classification / object-detection labels",
+      "url": "https://www.kaggle.com/datasets/arkadiyhacks/drinking-waste-classification",
+      "license": "CC0-1.0",
+      "role": "real phone images for PET bottle, glass bottle and aluminium can"
+    },
+    "trash_detection": {
+      "title": "Trash Detection Dataset",
+      "url": "https://doi.org/10.17632/z732f9pwxt.1",
+      "license": "CC-BY-4.0",
+      "role": "real waste scenes for paper/cardboard, glass and biodegradable waste"
+    },
+    "taco": {
+      "title": "TACO: Trash Annotations in Context",
+      "url": "https://github.com/pedropro/TACO",
+      "license": "image-level source license; annotation toolkit MIT",
+      "role": "real litter-in-context diversity; only exact matching categories"
+    },
+    "synthetic": {
+      "title": "Synthetic Outdoor Waste Object Detection Dataset",
+      "url": "https://doi.org/10.17632/2x69gjbcz6.2",
+      "license": "CC-BY-4.0",
+      "role": "rare battery/organic examples and multi-object outdoor scenes"
+    },
+    "recybat": {
+      "title": "RecyBat24",
+      "url": "https://doi.org/10.5281/zenodo.15490523",
+      "license": "CC-BY-4.0",
+      "role": "real battery images with instance annotations"
+    },
+    "plastic_vision": {
+      "title": "PlasticVision-BD",
+      "url": "https://doi.org/10.17632/wsxmhf8sgv.2",
+      "license": "CC-BY-4.0",
+      "role": "real plastic-bottle scenes with diverse lighting and backgrounds"
+    },
+    "negative": {
+      "title": "Devridaim hard-negative image set",
+      "url": "local/user and public-domain background images",
+      "license": "tracked per input bundle",
+      "role": "images that contain none of the six supported waste classes"
+    }
+  },
+  "images_by_split_and_source": {
+    "test/drinking": 365,
+    "test/negative": 240,
+    "test/recybat": 696,
+    "test/taco": 62,
+    "test/trash_detection": 254,
+    "train/drinking": 2724,
+    "train/negative": 1200,
+    "train/recybat": 1341,
+    "train/taco": 456,
+    "train/trash_detection": 2009,
+    "val/drinking": 563,
+    "val/negative": 240,
+    "val/recybat": 632,
+    "val/taco": 80,
+    "val/trash_detection": 527
+  },
+  "boxes_by_split_and_class": {
+    "test/aluminum_can": 134,
+    "test/battery": 2125,
+    "test/glass": 590,
+    "test/organic": 1542,
+    "test/paper": 412,
+    "test/plastic_bottle": 156,
+    "train/aluminum_can": 925,
+    "train/battery": 4075,
+    "train/glass": 2620,
+    "train/organic": 12978,
+    "train/paper": 3453,
+    "train/plastic_bottle": 1292,
+    "val/aluminum_can": 195,
+    "val/battery": 1941,
+    "val/glass": 630,
+    "val/organic": 4436,
+    "val/paper": 698,
+    "val/plastic_bottle": 269
+  },
+  "skipped": {
+    "non_normal_exif_orientation": 70,
+    "perceptual_duplicate": 167,
+    "exact_duplicate": 69
+  },
+  "total_images": 11389,
+  "total_boxes": 38471,
+  "split_policy": {
+    "drinking_and_taco": "stable source-id hash: 75% train, 15% validation, 10% test",
+    "trash_detection": "publisher split preserved",
+    "synthetic": "publisher train preserved; publisher validation deterministically halved into validation/test",
+    "deduplication": "exact SHA-256 and exact perceptual pHash before export; first real source wins",
+    "hard_negatives": "empty COCO annotation list; capped independently per split"
+  },
+  "box_policy": "Training boxes covering more than 80% of the image are rejected as likely classification/full-frame labels.",
+  "semantic_policy": "Broad plastic and metal labels were excluded; only labels matching the app's PET-bottle and aluminium-drink-can semantics were used."
+}

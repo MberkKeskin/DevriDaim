@@ -1,0 +1,36 @@
+# Dependencies and generated output
+node_modules/
+.expo/
+.expo-*/
+dist/
+web-build/
+output/
+tmp/
+coverage/
+*.log
+*.tsbuildinfo
+expo-env.d.ts
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.keystore
+*.jks
+
+# Python environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Editor and operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/

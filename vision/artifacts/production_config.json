@@ -1,0 +1,14 @@
+{
+  "classThresholds": {
+    "plastic_bottle": 0.7,
+    "aluminum_can": 0.6,
+    "glass": 0.575,
+    "paper": 0.9,
+    "organic": 0.65,
+    "battery": 0.75
+  },
+  "minimumClassMargin": 0.08,
+  "nmsThreshold": 0.45,
+  "maxBoxAreaRatio": 0.85,
+  "modelVersion": "20260821-nano416-v21"
+}

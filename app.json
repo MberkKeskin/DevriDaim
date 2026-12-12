@@ -1,0 +1,68 @@
+{
+  "expo": {
+    "name": "Devridaim",
+    "slug": "devridaim",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "scheme": "devridaim",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#F4F7F2"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "tr.ecoloop.devridaim",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Atığını tanımak ve geri dönüşüm sürecini başlatmak için kameraya erişim gerekir.",
+        "NSLocationWhenInUseUsageDescription": "Yakınındaki atık toplama noktalarını göstermek için konumuna erişim gerekir."
+      }
+    },
+    "android": {
+      "package": "tr.ecoloop.devridaim",
+      "adaptiveIcon": {
+        "backgroundColor": "#17342A"
+      },
+      "permissions": [
+        "CAMERA",
+        "ACCESS_COARSE_LOCATION",
+        "ACCESS_FINE_LOCATION"
+      ],
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static"
+    },
+    "plugins": [
+      "expo-router",
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Devridaim, analiz etmek istediğin atık fotoğrafını seçebilmek için galerine erişir.",
+          "cameraPermission": "Devridaim, atık fotoğrafı çekebilmek için kamerana erişir.",
+          "microphonePermission": false
+        }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Devridaim, canlı atık nesnesi tespiti için kameraya erişir.",
+          "recordAudioAndroid": false
+        }
+      ],
+      [
+        "expo-location",
+        {
+          "locationWhenInUsePermission": "Devridaim, yakınındaki atık toplama noktalarını göstermek için konumuna erişir."
+        }
+      ],
+      "expo-font"
+    ],
+    "experiments": {
+      "typedRoutes": true
+    }
+  }
+}
