@@ -177,8 +177,7 @@ Bu adım Expo hesabı ve EAS proje yapılandırması gerektirir.
 - [Yapay zekâ kullanım beyanı](docs/YAPAY_ZEKA_BEYANI.md)
 - [Test ve demo senaryosu](docs/TEST_VE_DEMO_SENARYOSU.md)
 - [Kütüphane ve lisanslar](docs/KUTUPHANE_VE_LISANSLAR.md)
-- [Görüntü işleme ve eğitim](vision/README.md)
-- [V2.1 model kartı](vision/artifacts/MODEL_CARD.md)
+
 
 ## Prototipten pilota
 
